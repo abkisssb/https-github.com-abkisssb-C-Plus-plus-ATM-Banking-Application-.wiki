@@ -4,12 +4,12 @@ Welcome to the https-github.com-abkisssb-C-Plus-plus-ATM-Banking-Application- wi
 This is ATM(Banking application) project in C++: It is going to be implemented in C++ using 
 classes and objects concept and having basic operations.
 
-1. Login(with limits to number of time a user can login)
-2. Show account info (Menu)
-3. Deposit
-4. Withdraw
-5. Transfer Money
-6. Exit 
+**1. Login(with limits to number of time a user can login)**
+**2. Show account info (Menu)**
+**3. Deposit**
+**4. Withdraw**
+**5. Transfer Money**
+**6. Exit **
 
 A class "Bank" with the following methods were created,
 
